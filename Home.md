@@ -8,4 +8,9 @@
 
 `TODO: documentation links will be added as the project is developed`
 
+* Server Core
+* Races
+* Skills
+* Civilizations
+
  
